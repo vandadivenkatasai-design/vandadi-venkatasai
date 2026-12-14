@@ -294,3 +294,35 @@ header {
     transform: translateY(-3px);
     box-shadow: 0 0 15px #00c6ff;
 }
+#about {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+#about h2 {
+    font-size: 36px;
+    color: #00d9ff;
+    margin-bottom: 25px;
+}
+
+#about p {
+    max-width: 900px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #e2e8f0;
+}
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+#skills {
+    padding: 60px 8%;
+}
+
+#internships {
+    padding: 60px 8%;
+}
